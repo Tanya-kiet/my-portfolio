@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tanya | Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<script>
+function showSection(sectionId) {
+    let sections = document.querySelectorAll(".page");
+    sections.forEach(sec => sec.style.display = "none");
+
+    document.getElementById(sectionId).style.display = "block";
+}
+</script>
+
+</head>
+
+<body onload="showSection('home')">
+
+<nav>
+<ul>
+<li><a href="javascript:void(0)" onclick="showSection('home')">Home</a></li>
+<li><a href="javascript:void(0)" onclick="showSection('about')">About</a></li>
+<li><a href="javascript:void(0)" onclick="showSection('skills')">Skills</a></li>
+<li><a href="javascript:void(0)" onclick="showSection('projects')">Projects</a></li>
+<li><a href="javascript:void(0)" onclick="showSection('Contact')">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero page">
+<h1>Hi, I'm <span>Tanya Bhadana</span></h1>
+<h3>Computer Science Undergraduate</h3>
+<p>
+I love building clean applications and solving real-world problems using logic, creativity, and technology.
+</p>
+<div class="btn-group">
+    <button class="primary" onclick="showSection('projects')">View Projects</button>
+    <a href="Resume.pdf" download>
+        <button class="outline">Download Resume</button>
+        </a>
+        
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section page">
+<h1 class="section-title">About Me</h1>
+<p>
+I am a Computer Science student at KIET Group of Institutions with a strong foundation in programming and problem solving.
+I learn best by building real projects and improving through practice.
+</p>
+
+<h2>Education</h2>
+<div class="card-container">
+<div class="card">
+<h3>B.Tech CS</h3>
+<p>KIET Group of Institutions</p>
+<p>2024 – Present | CGPA: 8.34</p>
+</div>
+
+<div class="card">
+<h3>Class XII</h3>
+<p>89%</p>
+<p>2023 – 2024</p>
+</div>
+
+<div class="card">
+<h3>Class X</h3>
+<p>82%</p>
+<p>2021 – 2022</p>
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills page">
+<h1 style="color:white; font-size: 50px;">My <span style="color:#ff6b6b; font-size: 50px;">Skills</span></h1>
+
+<div class="skill-container">
+<div class="skill-card">
+<h3>Programming Languages</h3>
+<p>Java, Python, C</p>
+</div>
+
+<div class="skill-card">
+<h3>Databases</h3>
+<p>MySQL</p>
+</div>
+
+<div class="skill-card">
+<h3>Core Concepts</h3>
+<p>Data Structures, OOP, Problem Solving</p>
+</div>
+
+<div class="skill-card">
+<h3>Tools & Platforms</h3>
+<p>Git, GitHub, VS Code</p>
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<!-- PROJECTS -->
+<section id="projects" class="section page">
+    <h1 style="color:w; font-size: 50px;">Projects</h1>
+    
+    <div class="project-grid">
+    
+    <div class="card">
+    <h3>Restaurant Website</h3>
+    <h3 style="color: #ff6b6b;"> using HTML and CSS </h3>
+    <p>
+    Designed and developed a restaurant website including menu, about, contact, and reservation sections.
+    </p>
+    </div>
+    
+    <div class="card">
+    <h3>Portfolio Website</h3>
+    <h3 style="color: #ff6b6b;"> using HTML and CSS, and JavaScript </h3>
+    <p>
+    Designed and built a responsive personal portfolio website to showcase projects and technical skills.
+    </p>
+    </div>
+    
+    <div class="card">
+    <h3>Moodify – AI Mood-Based Music Player</h3>
+    <p>
+    Created a Python Streamlit web app that detects facial mood and plays music accordingly.
+    </p>
+    </div>
+    
+    </div>
+    </section>
+    
+
+<!-- CONTACT -->
+<div id="Contact" class="page">
+<h1 style="color: #ff6b6b;">Contact Me</h1>
+<p><i class="fas fa-paper-plane"></i> tanyabhadana07@gmail.com</p>
+<p><i class="fas fa-phone-alt"></i> 7668207873</p>
+
+<div class="social-media">
+<a href="https://www.linkedin.com/in/tanya-bhadana-678a1a328/"><i class="fab fa-linkedin"></i></a>
+<a href="https://github.com/Tanya-kiet"><i class="fab fa-github-square"></i></a>
+<a href="https://x.com/tanyabhadana0"><i class="fab fa-twitter-square"></i></a>
+</div>
+</div>
+
+<div class="copyright">
+Tanya Bhadana © 2024 - All Rights Reserved
+</div>
+
+</body>
+</html>
